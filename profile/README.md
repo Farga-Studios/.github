@@ -2,37 +2,57 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farga-Studios/.github/main/assets/brand/logotipo-blanco.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farga-Studios/.github/main/assets/brand/logotipo-negro.svg">
-    <img alt="Farga Studios" src="https://raw.githubusercontent.com/Farga-Studios/.github/main/assets/brand/logotipo-negro.svg" width="240">
+    <img alt="Farga Studios" src="https://raw.githubusercontent.com/Farga-Studios/.github/main/assets/brand/logotipo-negro.svg" width="280">
   </picture>
-  <p><strong>Forging games. Empowering creators.</strong></p>
-  <p>Independent game development studio based in Valencia, Spain.</p>
+  <h3>Forging games. Empowering creators.</h3>
+  <p>Independent game development &amp; creator tools · Valencia, Spain</p>
+  <p><a href="https://sealsworn.pages.dev/">SEALSWORN</a> · <a href="https://github.com/orgs/Farga-Studios/repositories">Repositories</a> · <a href="https://x.com/FargaStudios">Follow on X</a></p>
 </div>
 
-## Our Games
+---
+
+## About Farga Studios
+
+Farga Studios is an independent, solo-developed studio creating video games and practical software for developers and creators. The studio combines game development with building tools that improve everyday creative workflows.
+
+## Featured game
 
 ### SEALSWORN
 
-A dark fantasy action RPG where every oath has a price.
+**Every oath has a price.**
 
-[Official website](https://sealsworn.pages.dev/) · [Downloads](https://github.com/Sealsworn/downloads/releases)
+A dark fantasy action RPG featuring dungeon exploration, combat, formidable enemies and ancient secrets. Built with C# and MonoGame, SEALSWORN is currently in active development.
 
-## Developer Tools
+[Official website](https://sealsworn.pages.dev/) · [Game downloads](https://github.com/Sealsworn/downloads/releases)
 
-| Project | Description |
+## Developer tools
+
+Free, open-source desktop applications designed to make creative and technical workflows more efficient.
+
+| Project | Overview | Availability |
+| --- | --- | --- |
+| [SpriteLab](https://github.com/Farga-Studios/SpriteLab) | Inspect, correct, animate and export 2D sprite sheets through a non-destructive workflow. | [Releases](https://github.com/Farga-Studios/SpriteLab/releases) |
+| [MarkdownLab](https://github.com/Farga-Studios/MarkdownLab) | Markdown reading and editing with live preview, document organization and HTML/PDF export. | [Releases](https://github.com/Farga-Studios/MarkdownLab/releases) |
+| [TileLab](https://github.com/Farga-Studios/TileLab) | 2D asset preparation and texture atlas tooling. | Early development |
+
+## Development infrastructure
+
+| Project | Overview |
 | --- | --- |
-| SpriteLab | Sprite editing, animation and asset processing. |
-| [MarkdownLab](https://github.com/Farga-Studios/MarkdownLab) | A modern Markdown reader for Windows. |
-| NetworkingLab | Private multiplayer networking research for SEALSWORN. |
-| Development Suite | Shared infrastructure and tools for game development. |
+| [DevelopmentSuite](https://github.com/Farga-Studios/DevelopmentSuite) | Shared foundations for studio applications, including update infrastructure and a consistent design system. |
+| [Suite.Updater](https://www.nuget.org/packages/FargaStudios.Suite.Updater) | Shared .NET component for signed update metadata, verified downloads and installer handoff. |
 
-## Our Philosophy
+The desktop tools target Windows and use technologies including .NET, Avalonia and WPF. Individual repositories document their requirements, release status and supported features.
 
-We believe in creativity, craftsmanship and open collaboration. Our developer tools are intended to be free and open source, contributing to the community that makes independent game development possible.
+## Open source & community
+
+The studio's public developer tools are licensed under MIT. Bug reports, feedback and contributions are welcome through the relevant project repositories. Game downloads and game assets are governed separately; refer to the applicable project terms.
+
+For downloads, documentation and development updates, use the links above.
 
 ---
 
 <div align="center">
-
-**Farga Studios · Valencia, Spain · Est. 2026**
-
+  <strong>Farga Studios</strong><br>
+  <sub>Independent studio · Valencia, Spain · Est. 2026</sub>
 </div>
